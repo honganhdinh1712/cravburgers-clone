@@ -8,8 +8,14 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-red: #f91814;
+  --color-beige: #f5e3cd;
+  --color-mustard: #ffd750;
+  --color-mustard-dark: #f4a804;
+  --color-black: #1b1b1b;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-modak: var(--font-display), "Modak Fallback", cursive;
 }
 
 @media (prefers-color-scheme: dark) {
