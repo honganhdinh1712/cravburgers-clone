@@ -23,3 +23,26 @@ body {
   color: var(--foreground);
   font-family: var(--font-modak);
 }
+
+.text-stroke-180 {
+  -webkit-text-stroke: 16px #fff;
+  paint-order: stroke fill;
+}
+
+.text-stroke-small {
+  -webkit-text-stroke: 1px #fff;
+  paint-order: stroke fill;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1.5vw); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.text40 {
+  font-size: 1.25vw;
+}
